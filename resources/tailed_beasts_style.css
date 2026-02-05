@@ -1,0 +1,48 @@
+/*
+blue: #0597F2
+orange:#F28705
+navy blue: #011640
+charcoal: #1C1D26
+dark blue: #010440
+off white: #F2F2F2
+
+*/
+
+
+
+body {
+	background-color: #F2F2F2;
+	padding: 0 24px 36px 24px;
+}
+
+a {
+	color: #011640;
+	font-weight: bold;
+}
+
+a:hover {
+	color: #F28705;
+
+}
+
+h1, h2 {
+	color: #011640;
+}
+
+h1 {
+	text-align: center;
+}
+
+p, li, table {
+	font-size: 1.2em;
+}
+
+th, td {
+	border: #F28705 solid 3px;
+	padding: 8px;
+}
+
+table {
+	border-collapse: collapse;
+	margin-left: auto;
+	margin-right: auto;
